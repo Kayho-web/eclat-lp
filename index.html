@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Éclat | Soft Glow Nails</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&family=Noto+Serif+JP:wght@300;400&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<section class="hero fade">
+  <div class="overlay"></div>
+  <div class="hero-content">
+    <h1 class="brand-main">Éclat</h1>
+    <p class="brand-sub">Soft Glow Nails</p>
+    <a href="#" class="btn">Reserve</a>
+  </div>
+</section>
+
+<section class="signature fade">
+  <div class="inner">
+    <h2>Signature</h2>
+    <div class="gallery signature-grid">
+      <img src="images/nail3.jpg">
+      <img src="images/nail6.jpg">
+    </div>
+  </div>
+</section>
+
+<section class="works fade">
+  <div class="inner">
+    <h2>Gallery</h2>
+    <div class="gallery custom-grid">
+      <img src="images/nail5.jpg">
+      <img src="images/nail8.jpg">
+      <img src="images/nail2.jpg">
+      <img src="images/nail4.jpg">
+      <img src="images/nail1.jpg">
+    </div>
+  </div>
+</section>
+
+<section class="price fade">
+  <div class="inner">
+    <h2>Price</h2>
+    <p>Simple Design ¥7,000</p>
+    <p>Art Design ¥8,500</p>
+    <p>Premium Design ¥10,000</p>
+  </div>
+</section>
+
+<section class="reservation fade">
+  <div class="inner">
+    <h2>Reservation</h2>
+    <a href="#" class="btn luxury-btn">Book Now</a>
+  </div>
+</section>
+
+<script>
+const fades = document.querySelectorAll('.fade');
+window.addEventListener('scroll', () => {
+  fades.forEach(el => {
+    const top = el.getBoundingClientRect().top;
+    if (top < window.innerHeight - 100) {
+      el.classList.add('active');
+    }
+  });
+});
+</script>
+
+</body>
+</html>
